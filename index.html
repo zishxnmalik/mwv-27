@@ -19,6 +19,20 @@ canvas{display:block}
 .pg{display:none;position:relative}
 .pg.active{display:block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  /* MWV-27: Desktop lyric synchronization fix */
+@media (min-width: 900px) {
+  #roll span {
+    transition:
+      opacity 0.15s ease-out,
+      transform 0.15s ease-out,
+      filter 0.15s ease-out !important;
+  }
+
+  #roll p.after span {
+    transition-delay: 0s !important;
+  }
+}
 </style>
 </head>
 <body>
