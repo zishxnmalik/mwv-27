@@ -4,8 +4,20 @@
 // 2. Paste your lines there, one line on each row, in the order they are sung.
 // 3. Save this file, then refresh the website.
 
-window.MY_LYRICS = `
+window.MY_LYRICS = ` AND I'M BACK ON MY GRIND
+A PSYCHIC READ MY LIFELINE, TOLD ME IN MY LIFETIME
 
+MY NAME WOULD HELP LIGHT UP THE CHICAGO SKYLINE
+AND THAT'S WHY I'M
+
+SEVEN O'CLOCK, THAT'S PRIMETIME
+HAVEN'LL WATCH, GOD CALLING FROM THE HOTLINES
+
+WHY HE KEEP GIVING ME HOT LINES?
+I'M A STAR, HOW COULD I NOT SHINE?
+
+HOW MANY LADIES IN THE HOUSE?
+HOE MANY LADIES IN THE HOUSE WITHOUT A SPOUSE?
 `;
 
 // The second, inside your 29-second clip, at which each row appears.
